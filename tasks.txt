@@ -1,0 +1,15 @@
+SystemCheck,0,2
+CommsCalibration,1,3
+LifeSupportRepair,3,5
+PowerGridInspection,2,4
+NavigationDiagnostics,5,7
+SampleCollection,0,1
+EmergencyTraining,4,6
+DockingAlignment,6,8
+ThermalRegulationTest,3,6
+HullIntegrityScan,1,2
+BackupPowerTest,6,7
+PayloadUnload,7,8
+OxygenLineCheck,2,3
+SensorArrayInstall,0,4
+FinalSafetyCheck,5,6

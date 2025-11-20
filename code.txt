@@ -1,0 +1,71 @@
+public class Task {
+    public String name;
+    public int startTime;
+    public int endTime;
+
+    public Task(String name, int startTime, int endTime) {
+        this.name = name;
+        this.startTime = startTime;
+        this.endTime = endTime;
+    }
+
+    public int getStartTime(){
+        return this.startTime;
+    }
+
+    public int getEndTime(){
+        return this.endTime;
+    }
+
+    public String getName(){
+        return this.name;
+    }
+
+    public void setEndTime(int endTime) {
+        this.endTime = endTime;
+    }
+
+    public void setStartTime(int startTime) {
+        this.startTime = startTime;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+}
+
+public class Item {
+    public String name;
+    public double weight;
+    public double benefit;
+
+    public Item(String name, double weight, double benefit) {
+        this.name = name;
+        this.weight = weight;
+        this.benefit = benefit;
+    }
+
+    public String getName(){
+        return this.name;
+    }
+
+    public double getWeight(){
+        return this.weight;
+    }
+
+    public double getBenefit(){
+        return this.benefit;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void setWeight(double weight) {
+        this.weight = weight;
+    }
+
+    public void setBenefit(double benefit) {
+        this.benefit = benefit;
+    }
+}
